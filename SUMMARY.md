@@ -19,6 +19,13 @@
 * [Earning yield while offers wait](mechanics/parked-capital.md)
 * [Fee schedule](mechanics/fees.md)
 
+## Collateral and currency
+
+* [Stock Tokens as collateral](collateral/stock-tokens.md)
+* [Collateral tiers and LTV limits](collateral/tiers-and-ltv.md)
+* [The loan currency: USDG](collateral/usdg.md)
+* [Collateral on the roadmap](collateral/next-markets.md)
+
 ## Robinhood Chain
 
 * [Why Temporal runs on Robinhood Chain](chain/the-case-for-robinhood-chain.md)
