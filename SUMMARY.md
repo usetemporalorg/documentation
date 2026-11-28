@@ -31,3 +31,13 @@
 * [Why Temporal runs on Robinhood Chain](chain/the-case-for-robinhood-chain.md)
 * [Network parameters](chain/parameters.md)
 * [Partners and infrastructure on Robinhood Chain](chain/neighbours.md)
+
+## Architecture
+
+* [System map](architecture/system-map.md)
+* [The contract set](architecture/contracts.md)
+* [The off-chain layer](architecture/services.md)
+* [Eligibility and roles](architecture/eligibility.md)
+* [Security and verification](architecture/assurance.md)
+* [Build, test and deploy](architecture/build-and-deploy.md)
+* [How the platform works](architecture/platform.md)
