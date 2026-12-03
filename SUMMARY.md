@@ -26,6 +26,14 @@
 * [The loan currency: USDG](collateral/usdg.md)
 * [Collateral on the roadmap](collateral/next-markets.md)
 
+## Managing risk
+
+* [Risk register](risk/register.md)
+* [How Temporal prices collateral](risk/pricing.md)
+* [Sequencer outages](risk/sequencer.md)
+* [The Stock Token issuer](risk/issuer.md)
+* [Precedents and the rules they produced](risk/precedents.md)
+
 ## Robinhood Chain
 
 * [Why Temporal runs on Robinhood Chain](chain/the-case-for-robinhood-chain.md)
