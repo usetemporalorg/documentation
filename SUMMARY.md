@@ -49,3 +49,9 @@
 * [Security and verification](architecture/assurance.md)
 * [Build, test and deploy](architecture/build-and-deploy.md)
 * [How the platform works](architecture/platform.md)
+
+## Compliance
+
+* [Where eligibility is enforced](compliance/boundary.md)
+* [Availability by region](compliance/jurisdictions.md)
+* [Temporal Labs and Temporal Foundation](compliance/entities.md)
