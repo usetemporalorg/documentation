@@ -50,6 +50,13 @@
 * [Build, test and deploy](architecture/build-and-deploy.md)
 * [How the platform works](architecture/platform.md)
 
+## Guides
+
+* [Borrowing against Stock Tokens](guides/borrowing.md)
+* [Lending on your own terms](guides/lending.md)
+* [Keepers, liquidators and auction bidders](guides/keepers-and-bidders.md)
+* [Reading the Explorer](guides/explorer.md)
+
 ## Compliance
 
 * [Where eligibility is enforced](compliance/boundary.md)
