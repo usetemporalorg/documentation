@@ -1,5 +1,5 @@
 ---
-description: How to read the Explorer, Temporal's public loan record, and the views beside it: Telemetry, oracles, the book and governance.
+description: "How to read the Explorer, Temporal's public loan record, and the views beside it: Telemetry, oracles, the book and governance."
 ---
 
 # Reading the Explorer
