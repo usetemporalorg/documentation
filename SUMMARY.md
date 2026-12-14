@@ -62,3 +62,19 @@
 * [Where eligibility is enforced](compliance/boundary.md)
 * [Availability by region](compliance/jurisdictions.md)
 * [Temporal Labs and Temporal Foundation](compliance/entities.md)
+
+## Transparency
+
+* [What anyone can check](transparency/what-you-can-check.md)
+* [How parameters change](transparency/parameter-changes.md)
+
+## Roadmap
+
+* [Roadmap: markets and features to come](roadmap/flight-plan.md)
+
+## Resources
+
+* [How Temporal makes money](resources/revenue.md)
+* [FAQ](resources/questions.md)
+* [Brand and official channels](resources/brand.md)
+* [Sources](resources/sources.md)
